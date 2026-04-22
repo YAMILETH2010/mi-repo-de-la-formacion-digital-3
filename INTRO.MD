@@ -1,18 +1,18 @@
-# este es una introduccion sobre github
+# Este es una introduccion sobre github
 
-# un poco sobre mis pasatiempos
-me gusta programar
-me gusta correr
-me gusta bailar
-me gusta explorar la naturaleza
+# Un poco sobre mis pasatiempos
+Me gusta programar
+Me gusta correr
+Me gusta bailar
+Me gusta explorar la naturaleza
 
-# algo sobre mis viajes
-- viajo al encuentro
-- viajo al mercado
-- viajo al trabajo
+# Algo sobre mis viajes
+- Viajo al encuentro
+- Viajo al mercado
+- Viajo al trabajo
 
-# algo sobre mi trabajo
-- soy docente de desarrollo de software
-- me gusta enseñar
-- me gusta programar
-- me gusta compartir conocimientos
+# Algo sobre mi trabajo
+- Soy docente de desarrollo de software
+- Me gusta enseñar
+- Me gusta programar
+- Me gusta compartir conocimientos
