@@ -1,4 +1,4 @@
-# Este es una introduccion sobre github
+# Es una introduccion al github
 
 # Un poco sobre mis pasatiempos
 Me gusta programar
